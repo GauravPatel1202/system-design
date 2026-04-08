@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://github.com/vijaygupta18/system-design-simulator">
+<a href="https://github.com/vijaygupta18/system-design">
   <img src="public/banner.svg" alt="SystemSim" width="900"/>
 </a>
 
@@ -247,8 +247,8 @@ Each problem includes requirements (QPS, storage, latency), constraints, progres
 ## Quick Start
 
 ```bash
-git clone https://github.com/vijaygupta18/system-design-simulator.git
-cd system-design-simulator
+git clone https://github.com/vijaygupta18/system-design.git
+cd system-design
 npm install
 npm run dev
 ```
